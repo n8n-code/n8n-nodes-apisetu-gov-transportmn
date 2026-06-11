@@ -1,0 +1,20 @@
+{
+  "node": "N8nDevApisetuGovTransportmn",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Development"
+  ],
+  "resources": {
+    "primaryDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-apisetu-gov-transportmn"
+      }
+    ],
+    "credentialDocumentation": [
+      {
+        "url": "https://github.com/n8n-code/n8n-nodes-apisetu-gov-transportmn?tab=readme-ov-file#credentials"
+      }
+    ]
+  }
+}
